@@ -2,6 +2,8 @@ site_name: APIFlask
 site_description: A lightweight Python web API framework.
 site_url: https://apiflask.com
 docs_dir: docs_zh
+hooks:
+  - docs_hooks.py
 theme:
   name: material
   custom_dir: docs_zh/_templates
