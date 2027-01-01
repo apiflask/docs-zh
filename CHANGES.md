@@ -1,3 +1,10 @@
+## Chinese documentation
+
+- Avoid extra spaces at soft line breaks in Chinese text ([issue #27][docs_zh_27]).
+
+[docs_zh_27]: https://github.com/apiflask/docs-zh/issues/27
+
+
 ## Version 2.4.0
 
 Released: 2025/3/25
